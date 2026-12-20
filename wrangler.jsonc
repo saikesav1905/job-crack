@@ -1,0 +1,21 @@
+{
+  "name": "job-hunter",
+  "main": "src/entry.py",
+  "compatibility_date": "2025-11-01",
+  "compatibility_flags": ["python_workers"],
+
+  // 11:30 UTC = 5:00 PM IST. Change to taste (cron is always UTC).
+  "triggers": { "crons": ["30 11 * * *"] },
+
+  "vars": {
+    "RESUME_FILE_ID": "19Ru0kGs8cBVEiS6LPBiMTjBOo4XfvUfv",
+    "SHEET_ID": "1LrX2JZaeP51xqNyRQX66xgCBFhhOH_Vbb_FIvKyD8Ao",
+    "FILTER_TAB": "Filter",
+    "RESULT_TAB": "Result",
+    "TELEGRAM_CHAT_ID": "1716497104",
+    "GEMINI_MODEL": "gemini-2.5-flash",
+    "MAX_JOBS": "15",
+    "WAIT_SECONDS": "2",
+    "MIN_SCORE": "50"
+  }
+}
